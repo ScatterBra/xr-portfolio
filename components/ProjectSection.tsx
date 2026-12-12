@@ -13,9 +13,11 @@ type ProjectSectionProps = {
   blur?: number;
   // Content of the slide-in "Learn More" panel; omit until the project has one
   details?: ReactNode;
+  // Turn off on the last section, where there is nothing further to scroll to
+  showScrollDown?: boolean;
 };
 
-export default function ProjectSection({ id, title, description, videoSrc, playbackRate = 1, blur = 0, details }: ProjectSectionProps) {
+export default function ProjectSection({ id, title, description, videoSrc, playbackRate = 1, blur = 0, details, showScrollDown = true }: ProjectSectionProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isVisible, setIsVisible] = useState(false);
@@ -98,6 +100,7 @@ export default function ProjectSection({ id, title, description, videoSrc, playb
       </div>
 
       {/* Scroll Down Button */}
+      {showScrollDown && (
       <button
         className={`scroll-down-btn ${isVisible ? "visible" : ""}`}
         id={`${id}-scroll-down-btn`}
@@ -134,6 +137,7 @@ export default function ProjectSection({ id, title, description, videoSrc, playb
           />
         </svg>
       </button>
+      )}
 
       {/* Slide-in Interface */}
       {details && (

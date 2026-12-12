@@ -3,7 +3,6 @@ import HeroSection from "@/components/HeroSection";
 import ProjectSection from "@/components/ProjectSection";
 import ProjectDetails from "@/components/ProjectDetails";
 import ProjectMeta from "@/components/ProjectMeta";
-import ResumeSection from "@/components/ResumeSection";
 
 // itch.io pages for the integrated builds: paste each link here once the page is up
 const ITCH = {
@@ -145,6 +144,7 @@ export default function Page() {
         description="Build homes for people, one client at a time."
         videoSrc="/media/op_bg.mp4"
         blur={4}
+        showScrollDown={false}
         details={
           <ProjectDetails
             header={
@@ -195,7 +195,6 @@ export default function Page() {
         }
       />
 
-      <ResumeSection />
     </main>
   );
 }
