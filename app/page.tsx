@@ -47,7 +47,7 @@ export default function Page() {
             }
             paragraphs={[
               { heading: "The game" },
-              "A VR escape house. The player starts in a shared hallway and walks through its doors into rooms that each teammate built: an office, a lab, a bedroom, a bathroom, a control room and more. Every room is its own puzzle. Solving it opens the way back to the hallway, and collectibles found along the way add to a score that follows the headset.",
+              "A VR escape house. The player starts in a shared hallway and walks through its doors into rooms that each teammate built: an office, a lab, a greenhouse, a bathroom, a control room and the captain’s quarters. Every room is its own puzzle. Solving it opens the way back to the hallway, and collectibles found along the way add to a score that follows the headset.",
               "The team shared one player rig with near-far grabbing, smooth turning and a score display, so every room plays with the same hands and the same rules.",
               { heading: "My part: the Office" },
               {
@@ -156,7 +156,7 @@ export default function Page() {
                   { label: "Play on itch.io", href: ITCH.op },
                   { label: "GitHub", href: GITHUB.op },
                 ]}
-                genre={["Building", "Simulation", "Design & Illustration", "Puzzle", "VR"]}
+                genre={["Building", "Simulation", "Sandbox", "Puzzle", "VR"]}
                 themes={["Cozy", "Relaxing", "Wholesome", "Family Friendly", "Cute"]}
               />
             }
