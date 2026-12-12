@@ -4,7 +4,7 @@ VR projects by Alleline (Rundong) He for CS 417 Virtual Reality at UIUC:
 
 - **MP1 · Escape House**, the Office escape room ([GitHub](https://github.com/ScatterBra/CS-417-Group-5))
 - **MP2 · Deadzone Outpost**, the Power Station ([GitHub](https://github.com/ScatterBra/CS_417_Team10))
-- **OP · Concrete Heart**, a home-building game ([GitHub](https://github.com/ScatterBra/cs417-final))
+- **OP · Architect Simulator**, a home-building game ([GitHub](https://github.com/ScatterBra/cs417-final))
 
 Built with Next.js, Tailwind CSS and shadcn/ui, on the same layout as my personal portfolio.
 

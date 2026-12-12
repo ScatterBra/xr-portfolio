@@ -138,7 +138,7 @@ export default function Page() {
       {/* OP */}
       <ProjectSection
         id="project-3-section"
-        title="OP · Concrete Heart"
+        title="OP · Architect Simulator"
         description="Build homes for people, one client at a time."
         videoSrc="/media/op_bg.mp4"
         blur={4}
