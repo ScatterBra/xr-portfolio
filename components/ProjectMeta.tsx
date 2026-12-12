@@ -5,7 +5,6 @@ type ProjectLink = {
 };
 
 type ProjectMetaProps = {
-  course: string;
   team: string[];
   role: string;
   links: ProjectLink[];
@@ -38,10 +37,9 @@ function Tags({ tags }: { tags: string[] }) {
   );
 }
 
-export default function ProjectMeta({ course, team, role, links, genre, themes }: ProjectMetaProps) {
+export default function ProjectMeta({ team, role, links, genre, themes }: ProjectMetaProps) {
   return (
     <dl className="max-w-2xl border-t border-black/10" style={{ fontFamily: "var(--font-serif)" }}>
-      <Row label="Course">{course}</Row>
       <Row label="Team">{team.join(" · ")}</Row>
       <Row label="My role">{role}</Row>
       <Row label="Play & code">

@@ -34,7 +34,6 @@ export default function Page() {
           <ProjectDetails
             header={
               <ProjectMeta
-                course="CS 417 Virtual Reality · Mini Project 1 · Meta Quest"
                 team={["Alleline (Rundong) He", "Hansen Zheng", "Wyatt Walsh", "Aster Yu", "Lucas Zhu"]}
                 role="Designer and developer of the Office escape room; hallway and room travel integration"
                 links={[
@@ -87,7 +86,6 @@ export default function Page() {
           <ProjectDetails
             header={
               <ProjectMeta
-                course="CS 417 Virtual Reality · Mini Project 2 (A + B) · Meta Quest"
                 team={["Alleline (Rundong) He", "Daryl Okeke", "Felix Romero", "Suhaas Kowthalam Jois"]}
                 role="Designer and developer of the Power Station; Power-to-Defense link"
                 links={[
@@ -149,7 +147,6 @@ export default function Page() {
           <ProjectDetails
             header={
               <ProjectMeta
-                course="CS 417 Virtual Reality · Open Project · Meta Quest 3"
                 team={["Alleline (Rundong) He", "Li Ziyang", "Zonglin Wu", "Keliang Zhu"]}
                 role="Project lead; core building system, tutorial, tour mode and the VR port"
                 links={[
