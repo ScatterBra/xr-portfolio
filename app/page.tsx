@@ -8,7 +8,7 @@ import ProjectMeta from "@/components/ProjectMeta";
 const ITCH = {
   mp1: "https://scatterbra.itch.io/cs-417-mp1b",
   mp2: "https://scatterbra.itch.io/cs-417-mp2b-team-10",
-  op: "",
+  op: "https://scatterbra.itch.io/cs-417-final-architect-simulator",
 };
 
 const GITHUB = {
