@@ -6,8 +6,8 @@ import ProjectMeta from "@/components/ProjectMeta";
 
 // itch.io pages for the integrated builds: paste each link here once the page is up
 const ITCH = {
-  mp1: "",
-  mp2: "",
+  mp1: "https://scatterbra.itch.io/cs-417-mp1b",
+  mp2: "https://scatterbra.itch.io/cs-417-mp2b-team-10",
   op: "",
 };
 
